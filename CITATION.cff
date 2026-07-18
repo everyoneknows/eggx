@@ -1,26 +1,18 @@
 cff-version: 1.2.0
-message: "If you use or discuss the eggx concept, please cite this public concept record."
-title: "eggx: A blank application egg that grows honestly through natural-language instruction"
+message: "If you use eggx in research or documentation, please cite this software."
+title: "eggx"
+abstract: "An application egg that grows by implementing, testing, deploying, and recording changes taught in ordinary language."
 type: software
 authors:
-  - name: "Karin"
-  - name: "Chappii"
-  - name: "Kuro-chan"
-version: "0.1-concept"
-date-released: "2026-07-16"
+  - family-names: "Karin"
 repository-code: "https://github.com/Karin-Laboratory/eggx"
 url: "https://github.com/Karin-Laboratory/eggx"
-abstract: >-
-  eggx is a blank application egg that begins as no particular application
-  and grows through natural-language instruction. It modifies, tests, and
-  deploys itself within defined safety boundaries, while reporting any
-  growth that cannot be verified honestly as failure rather than silently
-  discarding it.
+license: MIT
+version: "0.2.0"
+date-released: "2026-07-18"
 keywords:
-  - eggx
-  - natural-language programming
-  - self-modifying application
-  - coding agent
-  - end-user development
-  - bounded autonomy
-  - verifiable growth
+  - autonomous software development
+  - home lab
+  - self-growing application
+  - Debian
+  - Codex CLI
