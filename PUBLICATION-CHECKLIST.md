@@ -8,7 +8,7 @@
 - [ ] 未commitの重要な変更がない
 
 ```powershell
-Set-Location 'C:/Users/USER\OneDrive\Desktop\Karinlab\03eggx'
+Set-Location 'C:\path\to\eggx'
 git status --short
 git remote -v
 git tag --list
@@ -30,7 +30,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 ## 3. 差分確認
 
 ```powershell
-Set-Location 'C:/Users/USER\OneDrive\Desktop\Karinlab\03eggx'
+Set-Location 'C:\path\to\eggx'
 
 git status --short
 git diff --check
@@ -125,7 +125,7 @@ eggx_v02.sh.tar.gz.sha256
 添付前にWindowsで再確認:
 
 ```powershell
-Set-Location 'C:/Users/USER\OneDrive\Desktop\Karinlab\01egg\RC2'
+Set-Location 'C:\path\to\release'
 
 $Actual = (Get-FileHash .\eggx_v02.sh.tar.gz -Algorithm SHA256).Hash.ToLower()
 $Expected = ((Get-Content .\eggx_v02.sh.tar.gz.sha256 -Raw) -split '\s+')[0].ToLower()
